@@ -1,4 +1,4 @@
-# AegisAI – AI-Powered Emergency Management Prototype
+# Crisis AI – AI-Powered Emergency Management Prototype
 
 AegisAI is a web-based prototype designed to provide an intuitive interface for AI-assisted emergency and healthcare management workflows.
 
